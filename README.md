@@ -2,7 +2,7 @@
 
 A **Nexa** é o projeto que construo para organizar vendas: um CRM em formato Kanban com atendimento e qualificação pelo WhatsApp, acompanhando o lead do primeiro contato, passando pelas etapas do funil, até a negociação — que o executivo fecha pessoalmente.
 
-**Página do projeto:** https://ailton7898-hue.github.io/portfolio/
+**Página do projeto:** https://ailton7898-hue.github.io/nexa-projeto/
 
 Este repositório guarda a página de apresentação do projeto. O código interno, os dados e a operação da Nexa não ficam aqui.
 
